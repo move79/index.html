@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drama Playlist</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#111;
+  color:#fff;
+}
+header{
+  padding:15px;
+  text-align:center;
+  background:#000;
+  font-size:20px;
+  font-weight:bold;
+}
+.playlist{
+  padding:10px;
+}
+.playlist h2{
+  margin:10px 0;
+  font-size:18px;
+  color:#ffcc00;
+}
+.video-box{
+  margin-bottom:25px;
+  background:#000;
+  border-radius:6px;
+  overflow:hidden;
+}
+.video-title{
+  padding:8px;
+  font-size:14px;
+}
+.iframe-wrap{
+  position:relative;
+  padding-bottom:56.25%;
+  height:0;
+}
+.iframe-wrap iframe{
+  position:absolute;
+  width:100%;
+  height:100%;
+  border:0;
+}
+.ad-box{
+  display:flex;
+  justify-content:center;
+  padding:5px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>🎬 বাংলা ড্রামা প্লেলিস্ট</header>
+
+<!-- ===== Playlist 1 ===== -->
+<div class="playlist">
+<h2>ড্রামা – সিজন ১</h2>
+
+<div class="video-box">
+  <div class="iframe-wrap">
+    <iframe src="https://www.youtube.com/embed/NkIqiqZVL5M"
+    allowfullscreen></iframe>
+  </div>
+  <div class="video-title">পর্ব ১</div>
+
+  <!-- Adsterra Banner -->
+  <div class="ad-box">
+    <script>
+      atOptions = {
+        'key' : '37770c01e195d34655d60f88379f9517',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highperformanceformat.com/37770c01e195d34655d60f88379f9517/invoke.js"></script>
+  </div>
+</div>
+
+<div class="video-box">
+  <div class="iframe-wrap">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID_2"
+    allowfullscreen></iframe>
+  </div>
+  <div class="video-title">পর্ব ২</div>
+
+  <div class="ad-box">
+    <script>
+      atOptions = {
+        'key' : '37770c01e195d34655d60f88379f9517',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highperformanceformat.com/37770c01e195d34655d60f88379f9517/invoke.js"></script>
+  </div>
+</div>
+
+</div>
+
+<!-- ===== Playlist 2 ===== -->
+<div class="playlist">
+<h2>ড্রামা – সিজন ২</h2>
+
+<!-- একইভাবে ভিডিও যোগ করবে -->
+</div>
+
+</body>
+</html>
